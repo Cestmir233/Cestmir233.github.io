@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "cz.nezapomen.app",
+    "sha256_cert_fingerprints": ["B6:D4:FC:DF:2E:6E:E6:E9:59:B1:07:6F:27:75:C2:B8:83:81:75:DF:48:43:AE:8E:3C:02:10:90:06:96:E1:C8"]
+  }
+}]
