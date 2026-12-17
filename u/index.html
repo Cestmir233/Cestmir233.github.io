@@ -37,6 +37,7 @@
       { weekday: "long", day: "numeric", month: "long", year: "numeric", hour: "2-digit", minute: "2-digit" }));
   var rep = ["", "denně", "týdně", "měsíčně", "ročně", "každých 14 dní"][parseInt(p.get("r") || "0", 10)] || "";
   if (rep) lines.push("🔁 " + rep);
+  if (p.get("o")) lines.push("📝 " + p.get("o"));
   if (p.get("s") === "1") lines.push("🔕 bez upozornění");
   else if (parseInt(p.get("a") || "0", 10) > 0) lines.push("⏰ " + p.get("a") + " d předem");
   document.getElementById("meta").innerHTML = lines.map(function (l) {
